@@ -1,0 +1,56 @@
+/* 1. Reset básico */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* 2. Fondo SOLO para la home */
+.home {
+    background-image: url("fondo.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* 3. Menú */
+.nav {
+    background-color: black;
+    padding: 15px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.nav a:hover {
+    color: pink;
+}
+
+/* 4. Título */
+h1 {
+    margin-top: 40px;
+    color: black;
+    font-family: 'Fascinate', cursive;
+}
+
+/* 5. Contenedor de cantantes */
+.cantantes {
+    margin-top: 40px;
+}
+
+/* 6. Imágenes */
+.cantantes img {
+    width: 150px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+/* 7. Hover en imágenes */
+.cantantes img:hover {
+    transform: scale(1.1);
+}
+
